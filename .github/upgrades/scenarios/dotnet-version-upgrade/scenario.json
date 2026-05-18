@@ -1,0 +1,11 @@
+{
+  "scenarioId": "dotnet-version-upgrade",
+  "operationId": "8d460aae-7453-4939-a6bd-3af32ce77a81",
+  "description": "Upgrade .NET projects to newer .NET versions",
+  "startTime": "2026-05-18T10:26:45.0483401Z",
+  "lastUpdateTime": "2026-05-18T10:26:56.4791227Z",
+  "properties": {
+    "UpgradeTargetFramework": "net11.0"
+  },
+  "folderPath": ""
+}

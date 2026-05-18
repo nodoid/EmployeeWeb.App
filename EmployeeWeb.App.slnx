@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EmployeeWeb.App/EmployeeWeb.App.csproj" />
+  <Project Path="EmployeeWeb.Shared/EmployeeWeb.Shared.csproj" />
+</Solution>
